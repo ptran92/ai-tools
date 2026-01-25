@@ -1,0 +1,32 @@
+name: Local Config
+version: 1.0.0
+schema: v1
+models:
+  - name: Master Qwen Coder
+    provider: ollama
+    model: qwen2.5-coder:14b
+    roles:
+      - edit
+      - apply
+
+  - name: Qwen Autocomplete
+    provider: ollama
+    model: qwen2.5-coder:3b
+    roles:
+      - autocomplete
+    systemMessage: |
+      You are an expert code autocompleter.
+
+  - name: gpt-oss-20b
+    provider: ollama
+    model: gpt-oss:20b
+    roles:
+      - chat
+      
+embeddings:
+  provider: ollama
+  model: gpt-oss:20b
+context:
+  - provider: code
+  - provider: folder
+  - provider: diff
