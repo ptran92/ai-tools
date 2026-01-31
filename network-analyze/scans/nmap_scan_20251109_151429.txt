@@ -1,0 +1,93 @@
+# Nmap 7.98 scan initiated Sun Nov  9 15:14:29 2025 as: nmap -A -oN scans/nmap_scan_20251109_151429.txt 192.168.100.22
+Nmap scan report for 192.168.100.22 (192.168.100.22)
+Host is up (0.0029s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT      STATE SERVICE VERSION
+80/tcp    open  http    httpd/2.0
+|_http-server-header: httpd/2.0
+|_http-title: Site doesn't have a title (text/html).
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sun, 09 Nov 2025 08:14:41 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>404 Not Found</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>404 Not Found</H4>
+|     File not found.
+|     </BODY></HTML>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sun, 09 Nov 2025 08:14:36 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><script>window.top.location.href='/Main_Login.asp';</script>
+|     </HEAD></HTML>
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.0 501 Not Implemented
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sun, 09 Nov 2025 08:14:36 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>501 Not Implemented</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>501 Not Implemented</H4>
+|     That method is not implemented.
+|     </BODY></HTML>
+|   Help: 
+|     HTTP/1.0 400 Bad Request
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sun, 09 Nov 2025 08:14:55 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>400 Bad Request</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>400 Bad Request</H4>
+|     Can't parse request.
+|_    </BODY></HTML>
+49152/tcp open  upnp    Cisco-Linksys E4200 WAP upnpd (UPnP 1.0)
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.98%I=7%D=11/9%Time=69104D6C%P=arm-apple-darwin24.4.0%r(G
+SF:etRequest,10D,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20httpd/2\.0\r\nx-fra
+SF:me-options:\x20SAMEORIGIN\r\nx-xss-protection:\x201;\x20mode=block\r\nD
+SF:ate:\x20Sun,\x2009\x20Nov\x202025\x2008:14:36\x20GMT\r\nContent-Type:\x
+SF:20text/html\r\nConnection:\x20close\r\n\r\n<HTML><HEAD><script>window\.
+SF:top\.location\.href='/Main_Login\.asp';</script>\n</HEAD></HTML>\n")%r(
+SF:HTTPOptions,15C,"HTTP/1\.0\x20501\x20Not\x20Implemented\r\nServer:\x20h
+SF:ttpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protection:\x201;\
+SF:x20mode=block\r\nDate:\x20Sun,\x2009\x20Nov\x202025\x2008:14:36\x20GMT\
+SF:r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\n<HTML><HEA
+SF:D><TITLE>501\x20Not\x20Implemented</TITLE></HEAD>\n<BODY\x20BGCOLOR=\"#
+SF:cc9999\"><H4>501\x20Not\x20Implemented</H4>\nThat\x20method\x20is\x20no
+SF:t\x20implemented\.\n</BODY></HTML>\n")%r(RTSPRequest,15C,"HTTP/1\.0\x20
+SF:501\x20Not\x20Implemented\r\nServer:\x20httpd/2\.0\r\nx-frame-options:\
+SF:x20SAMEORIGIN\r\nx-xss-protection:\x201;\x20mode=block\r\nDate:\x20Sun,
+SF:\x2009\x20Nov\x202025\x2008:14:36\x20GMT\r\nContent-Type:\x20text/html\
+SF:r\nConnection:\x20close\r\n\r\n<HTML><HEAD><TITLE>501\x20Not\x20Impleme
+SF:nted</TITLE></HEAD>\n<BODY\x20BGCOLOR=\"#cc9999\"><H4>501\x20Not\x20Imp
+SF:lemented</H4>\nThat\x20method\x20is\x20not\x20implemented\.\n</BODY></H
+SF:TML>\n")%r(FourOhFourRequest,13A,"HTTP/1\.0\x20404\x20Not\x20Found\r\nS
+SF:erver:\x20httpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protect
+SF:ion:\x201;\x20mode=block\r\nDate:\x20Sun,\x2009\x20Nov\x202025\x2008:14
+SF::41\x20GMT\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\
+SF:n<HTML><HEAD><TITLE>404\x20Not\x20Found</TITLE></HEAD>\n<BODY\x20BGCOLO
+SF:R=\"#cc9999\"><H4>404\x20Not\x20Found</H4>\nFile\x20not\x20found\.\n</B
+SF:ODY></HTML>\n")%r(Help,145,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nServe
+SF:r:\x20httpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protection:
+SF:\x201;\x20mode=block\r\nDate:\x20Sun,\x2009\x20Nov\x202025\x2008:14:55\
+SF:x20GMT\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\n<HT
+SF:ML><HEAD><TITLE>400\x20Bad\x20Request</TITLE></HEAD>\n<BODY\x20BGCOLOR=
+SF:\"#cc9999\"><H4>400\x20Bad\x20Request</H4>\nCan't\x20parse\x20request\.
+SF:\n</BODY></HTML>\n");
+Service Info: CPE: cpe:/h:cisco:e4200
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Nov  9 15:15:56 2025 -- 1 IP address (1 host up) scanned in 86.63 seconds

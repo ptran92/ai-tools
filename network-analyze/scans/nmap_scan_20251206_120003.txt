@@ -1,0 +1,704 @@
+# Nmap 7.98 scan initiated Sat Dec  6 12:00:03 2025 as: nmap -A -oN scans/nmap_scan_20251206_120003.txt 192.168.1.1/24
+Nmap scan report for gpon.net (192.168.1.1)
+Host is up (0.0042s latency).
+Not shown: 996 closed tcp ports (conn-refused)
+PORT    STATE    SERVICE   VERSION
+23/tcp  filtered telnet
+53/tcp  open     domain    (unknown banner: x.x.x)
+| dns-nsid: 
+|   NSID: DNS_AF_KV1_12 (444e535f41465f4b56315f3132)
+|   id.server: DNS_AF_KV1_12
+|_  bind.version: x.x.x
+| fingerprint-strings: 
+|   DNSVersionBindReqTCP: 
+|     version
+|     bind
+|_    x.x.x
+80/tcp  open     http
+|_http-title: Did not follow redirect to https://gpon.net/
+|_http-server-header: <empty>
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 302 Moved Temporarily
+|     Connection: close
+|     Cache-Control: no-cache,no-store
+|     Pragma: no-cache
+|     Content-Length: 793
+|     Set-Cookie: SID=fe61cc8a2204551567afbd31175cb59b45d084e0946cb91c88d3d47908f3418a; PATH=/; HttpOnly; SameSite=strict
+|     Server: 
+|     Accept-Ranges: bytes
+|     X-Content-Type-Options: nosniff
+|     X-XSS-Protection: 1; mode=block
+|     Content-Security-Policy: frame-ancestors 'self' 
+|     X-Frame-Options: SAMEORIGIN
+|     Location: https:///
+|     Content-Type: text/html; charset=utf-8
+|     <html>
+|     <head>
+|     <title>302 Found</title>
+|     </head>
+|     <body bgcolor="#FFFFFF" text="#000000" link="#2020ff" vlink="#4040cc">
+|     <h2>302 Found</h2>
+|     <span>The requested URL is going to be https.</span>
+|     <div style="display:none">
+|     <span>Padding so that MSIE deigns to show this error instead of its own canned one.</span>
+|     <span>Padding so that MSIE deigns to show this error instead of its own canned one.</span>
+|     <span>Padding so th
+|   HTTPOptions: 
+|     HTTP/1.1 400 Bad Request
+|     Connection: close
+|     Content-Type: text/html; charset=iso-8859-1
+|     X-Content-Type-Options: nosniff
+|     X-XSS-Protection: 1; mode=block
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Security-Policy: frame-ancestors 'self'; 
+|     Cache-Control: no-cache,no-store
+|     Pragma: no-cache
+|     <html>
+|     <head><title>400 Bad Request</title></head>
+|     <body bgcolor="#FFFFFF" text="#000000" link="#2020ff" vlink="#4040cc">
+|     <h2>400 Bad Request</h2>
+|     Your request has bad syntax or is inherently impossible to satisfy.
+|     <div style="display:none">
+|     <ajax_response_xml_root>
+|     <IF_ERRORSTR>SessionTimeout</IF_ERRORSTR>
+|     <IF_ERRORPARAM>SUCC</IF_ERRORPARAM>
+|     <IF_ERRORTYPE>SUCC</IF_ERRORTYPE>
+|_    </ajax_response_xml_roo
+443/tcp open     ssl/https
+| ssl-cert: Subject: commonName=192.168.1.1/organizationName=ZTE/stateOrProvinceName=JiangSu/countryName=CN
+| Not valid before: 2019-11-15T01:57:17
+|_Not valid after:  2036-04-19T01:57:17
+|_ssl-date: TLS randomness does not represent time
+|_http-server-header: <empty>
+|_http-title: &#70;&#54;&#55;&#48;&#89;
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Connection: close
+|     Content-Type: text/html; charset=iso-8859-1
+|     X-Content-Type-Options: nosniff
+|     X-XSS-Protection: 1; mode=block
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Security-Policy: frame-ancestors 'self'; 
+|     Cache-Control: no-cache,no-store
+|     Pragma: no-cache
+|     <html>
+|     <head><title>404 Not Found</title></head>
+|     <body bgcolor="#FFFFFF" text="#000000" link="#2020ff" vlink="#4040cc">
+|     <h2>404 Not Found</h2>
+|     <span>The requested URL was not found on this server.</span>
+|     <div style="display:none">
+|     <ajax_response_xml_root>
+|     <IF_ERRORSTR>SessionTimeout</IF_ERRORSTR>
+|     <IF_ERRORPARAM>SUCC</IF_ERRORPARAM>
+|     <IF_ERRORTYPE>SUCC</IF_ERRORTYPE>
+|     </ajax_response_xml_root>
+|     <span>Padd
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Connection: close
+|     Cache-Control: no-cache,no-store
+|     Pragma: no-cache
+|     Content-Length: 156491
+|     Set-Cookie: SID_HTTPS_=0e39de6ecaf50e38915a244169e4aed358d50788f5c2753ce62092048fe26f43; PATH=/; Secure; HttpOnly; SameSite=strict
+|     Set-Cookie: _TESTCOOKIESUPPORT_HTTPS_=1; PATH=/; Secure; HttpOnly; SameSite=strict
+|     Server: 
+|     Accept-Ranges: bytes
+|     X-Content-Type-Options: nosniff
+|     X-XSS-Protection: 1; mode=block
+|     Content-Security-Policy: frame-ancestors 'self' 
+|     X-Frame-Options: SAMEORIGIN
+|     Content-Type: text/html; charset=utf-8
+|     <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/transitional.dtd">
+|     <html xmlns="http://www.w3.org/1999/xhtml">
+|     <head>
+|     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+|     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+|     <link rel="shortcut icon" href="/img/favicon_viet.ico" />
+|_    <title>&
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port53-TCP:V=7.98%I=7%D=12/6%Time=6933B893%P=arm-apple-darwin24.4.0%r(D
+SF:NSVersionBindReqTCP,32,"\x000\0\x06\x85\0\0\x01\0\x01\0\0\0\0\x07versio
+SF:n\x04bind\0\0\x10\0\x03\xc0\x0c\0\x10\0\x03\0\0\0\0\0\x06\x05x\.x\.x");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.98%I=7%D=12/6%Time=6933B88E%P=arm-apple-darwin24.4.0%r(G
+SF:etRequest,4FA,"HTTP/1\.0\x20302\x20Moved\x20Temporarily\r\nConnection:\
+SF:x20close\r\nCache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\
+SF:r\nContent-Length:\x20793\r\nSet-Cookie:\x20SID=fe61cc8a2204551567afbd3
+SF:1175cb59b45d084e0946cb91c88d3d47908f3418a;\x20PATH=/;\x20HttpOnly;\x20S
+SF:ameSite=strict\r\nServer:\x20\r\nAccept-Ranges:\x20bytes\r\nX-Content-T
+SF:ype-Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nCon
+SF:tent-Security-Policy:\x20frame-ancestors\x20'self'\x20\r\nX-Frame-Optio
+SF:ns:\x20SAMEORIGIN\r\nLocation:\x20https:///\r\nContent-Type:\x20text/ht
+SF:ml;\x20charset=utf-8\r\n\r\n\n<html>\n<head>\n<title>302\x20Found</titl
+SF:e>\n</head>\n<body\x20bgcolor=\"#FFFFFF\"\x20text=\"#000000\"\x20link=\
+SF:"#2020ff\"\x20vlink=\"#4040cc\">\n<h2>302\x20Found</h2>\n<span>The\x20r
+SF:equested\x20URL\x20is\x20going\x20to\x20be\x20https\.</span>\n<div\x20s
+SF:tyle=\"display:none\">\n<span>Padding\x20so\x20that\x20MSIE\x20deigns\x
+SF:20to\x20show\x20this\x20error\x20instead\x20of\x20its\x20own\x20canned\
+SF:x20one\.</span>\n<span>Padding\x20so\x20that\x20MSIE\x20deigns\x20to\x2
+SF:0show\x20this\x20error\x20instead\x20of\x20its\x20own\x20canned\x20one\
+SF:.</span>\n<span>Padding\x20so\x20th")%r(HTTPOptions,5C7,"HTTP/1\.1\x204
+SF:00\x20Bad\x20Request\r\nConnection:\x20close\r\nContent-Type:\x20text/h
+SF:tml;\x20charset=iso-8859-1\r\nX-Content-Type-Options:\x20nosniff\r\nX-X
+SF:SS-Protection:\x201;\x20mode=block\r\nX-Frame-Options:\x20SAMEORIGIN\r\
+SF:nContent-Security-Policy:\x20frame-ancestors\x20'self';\x20\r\nCache-Co
+SF:ntrol:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\n\r\n\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<html>\n\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<head><title>40
+SF:0\x20Bad\x20Request</title></head>\n\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20<body\x20bgcolor=\"#FFFFFF\"\x20text=\"#
+SF:000000\"\x20link=\"#2020ff\"\x20vlink=\"#4040cc\">\n\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<h2>400\x20Bad\x20Reques
+SF:t</h2>\nYour\x20request\x20has\x20bad\x20syntax\x20or\x20is\x20inherent
+SF:ly\x20impossible\x20to\x20satisfy\.\n<div\x20style=\"display:none\">\n<
+SF:ajax_response_xml_root>\n<IF_ERRORSTR>SessionTimeout</IF_ERRORSTR>\n<IF
+SF:_ERRORPARAM>SUCC</IF_ERRORPARAM>\n<IF_ERRORTYPE>SUCC</IF_ERRORTYPE>\n</
+SF:ajax_response_xml_roo");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=12/6%Time=6933B892%P=arm-apple-darwin24.
+SF:4.0%r(GetRequest,8223,"HTTP/1\.0\x20200\x20OK\r\nConnection:\x20close\r
+SF:\nCache-Control:\x20no-cache,no-store\r\nPragma:\x20no-cache\r\nContent
+SF:-Length:\x20156491\r\nSet-Cookie:\x20SID_HTTPS_=0e39de6ecaf50e38915a244
+SF:169e4aed358d50788f5c2753ce62092048fe26f43;\x20PATH=/;\x20Secure;\x20Htt
+SF:pOnly;\x20SameSite=strict\r\nSet-Cookie:\x20_TESTCOOKIESUPPORT_HTTPS_=1
+SF:;\x20PATH=/;\x20Secure;\x20HttpOnly;\x20SameSite=strict\r\nServer:\x20\
+SF:r\nAccept-Ranges:\x20bytes\r\nX-Content-Type-Options:\x20nosniff\r\nX-X
+SF:SS-Protection:\x201;\x20mode=block\r\nContent-Security-Policy:\x20frame
+SF:-ancestors\x20'self'\x20\r\nX-Frame-Options:\x20SAMEORIGIN\r\nContent-T
+SF:ype:\x20text/html;\x20charset=utf-8\r\n\r\n<!DOCTYPE\x20HTML\x20PUBLIC\
+SF:x20\"-//W3C//DTD\x20HTML\x204\.01\x20Transitional//EN\"\x20\"http://www
+SF:\.w3\.org/TR/html4/transitional\.dtd\">\n<html\x20xmlns=\"http://www\.w
+SF:3\.org/1999/xhtml\">\n<head>\n<meta\x20http-equiv=\"Content-Type\"\x20c
+SF:ontent=\"text/html;\x20charset=utf-8\"\x20/>\n<meta\x20http-equiv=\"X-U
+SF:A-Compatible\"\x20content=\"IE=edge\">\n\n<link\x20rel=\"shortcut\x20ic
+SF:on\"\x20href=\"/img/favicon_viet\.ico\"\x20/>\n\n<title>&")%r(FourOhFou
+SF:rRequest,5BA,"HTTP/1\.0\x20404\x20Not\x20Found\r\nConnection:\x20close\
+SF:r\nContent-Type:\x20text/html;\x20charset=iso-8859-1\r\nX-Content-Type-
+SF:Options:\x20nosniff\r\nX-XSS-Protection:\x201;\x20mode=block\r\nX-Frame
+SF:-Options:\x20SAMEORIGIN\r\nContent-Security-Policy:\x20frame-ancestors\
+SF:x20'self';\x20\r\nCache-Control:\x20no-cache,no-store\r\nPragma:\x20no-
+SF:cache\r\n\r\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:\x20\x20<html>\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20<head><title>404\x20Not\x20Found</title></head>\n\x20\x20\x2
+SF:0\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20<body\x20bgcolor
+SF:=\"#FFFFFF\"\x20text=\"#000000\"\x20link=\"#2020ff\"\x20vlink=\"#4040cc
+SF:\">\n\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x
+SF:20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\
+SF:x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20\x20
+SF:<h2>404\x20Not\x20Found</h2>\n<span>The\x20requested\x20URL\x20was\x20n
+SF:ot\x20found\x20on\x20this\x20server\.</span>\n<div\x20style=\"display:n
+SF:one\">\n<ajax_response_xml_root>\n<IF_ERRORSTR>SessionTimeout</IF_ERROR
+SF:STR>\n<IF_ERRORPARAM>SUCC</IF_ERRORPARAM>\n<IF_ERRORTYPE>SUCC</IF_ERROR
+SF:TYPE>\n</ajax_response_xml_root>\n<span>Padd");
+
+Nmap scan report for 192.168.1.2 (192.168.1.2)
+Host is up (0.0046s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT      STATE SERVICE VERSION
+80/tcp    open  http    httpd/2.0
+|_http-server-header: httpd/2.0
+|_http-title: Site doesn't have a title (text/html).
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 404 Not Found
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sat, 06 Dec 2025 05:01:07 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>404 Not Found</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>404 Not Found</H4>
+|     File not found.
+|     </BODY></HTML>
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sat, 06 Dec 2025 05:01:02 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><script>window.top.location.href='/Main_Login.asp';</script>
+|     </HEAD></HTML>
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.0 501 Not Implemented
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sat, 06 Dec 2025 05:01:02 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>501 Not Implemented</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>501 Not Implemented</H4>
+|     That method is not implemented.
+|     </BODY></HTML>
+|   Help: 
+|     HTTP/1.0 400 Bad Request
+|     Server: httpd/2.0
+|     x-frame-options: SAMEORIGIN
+|     x-xss-protection: 1; mode=block
+|     Date: Sat, 06 Dec 2025 05:01:22 GMT
+|     Content-Type: text/html
+|     Connection: close
+|     <HTML><HEAD><TITLE>400 Bad Request</TITLE></HEAD>
+|     <BODY BGCOLOR="#cc9999"><H4>400 Bad Request</H4>
+|     Can't parse request.
+|_    </BODY></HTML>
+49152/tcp open  upnp    Cisco-Linksys E4200 WAP upnpd (UPnP 1.0)
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port80-TCP:V=7.98%I=7%D=12/6%Time=6933B88E%P=arm-apple-darwin24.4.0%r(G
+SF:etRequest,10D,"HTTP/1\.0\x20200\x20OK\r\nServer:\x20httpd/2\.0\r\nx-fra
+SF:me-options:\x20SAMEORIGIN\r\nx-xss-protection:\x201;\x20mode=block\r\nD
+SF:ate:\x20Sat,\x2006\x20Dec\x202025\x2005:01:02\x20GMT\r\nContent-Type:\x
+SF:20text/html\r\nConnection:\x20close\r\n\r\n<HTML><HEAD><script>window\.
+SF:top\.location\.href='/Main_Login\.asp';</script>\n</HEAD></HTML>\n")%r(
+SF:HTTPOptions,15C,"HTTP/1\.0\x20501\x20Not\x20Implemented\r\nServer:\x20h
+SF:ttpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protection:\x201;\
+SF:x20mode=block\r\nDate:\x20Sat,\x2006\x20Dec\x202025\x2005:01:02\x20GMT\
+SF:r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\n<HTML><HEA
+SF:D><TITLE>501\x20Not\x20Implemented</TITLE></HEAD>\n<BODY\x20BGCOLOR=\"#
+SF:cc9999\"><H4>501\x20Not\x20Implemented</H4>\nThat\x20method\x20is\x20no
+SF:t\x20implemented\.\n</BODY></HTML>\n")%r(RTSPRequest,15C,"HTTP/1\.0\x20
+SF:501\x20Not\x20Implemented\r\nServer:\x20httpd/2\.0\r\nx-frame-options:\
+SF:x20SAMEORIGIN\r\nx-xss-protection:\x201;\x20mode=block\r\nDate:\x20Sat,
+SF:\x2006\x20Dec\x202025\x2005:01:02\x20GMT\r\nContent-Type:\x20text/html\
+SF:r\nConnection:\x20close\r\n\r\n<HTML><HEAD><TITLE>501\x20Not\x20Impleme
+SF:nted</TITLE></HEAD>\n<BODY\x20BGCOLOR=\"#cc9999\"><H4>501\x20Not\x20Imp
+SF:lemented</H4>\nThat\x20method\x20is\x20not\x20implemented\.\n</BODY></H
+SF:TML>\n")%r(FourOhFourRequest,13A,"HTTP/1\.0\x20404\x20Not\x20Found\r\nS
+SF:erver:\x20httpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protect
+SF:ion:\x201;\x20mode=block\r\nDate:\x20Sat,\x2006\x20Dec\x202025\x2005:01
+SF::07\x20GMT\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\
+SF:n<HTML><HEAD><TITLE>404\x20Not\x20Found</TITLE></HEAD>\n<BODY\x20BGCOLO
+SF:R=\"#cc9999\"><H4>404\x20Not\x20Found</H4>\nFile\x20not\x20found\.\n</B
+SF:ODY></HTML>\n")%r(Help,145,"HTTP/1\.0\x20400\x20Bad\x20Request\r\nServe
+SF:r:\x20httpd/2\.0\r\nx-frame-options:\x20SAMEORIGIN\r\nx-xss-protection:
+SF:\x201;\x20mode=block\r\nDate:\x20Sat,\x2006\x20Dec\x202025\x2005:01:22\
+SF:x20GMT\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\n\r\n<HT
+SF:ML><HEAD><TITLE>400\x20Bad\x20Request</TITLE></HEAD>\n<BODY\x20BGCOLOR=
+SF:\"#cc9999\"><H4>400\x20Bad\x20Request</H4>\nCan't\x20parse\x20request\.
+SF:\n</BODY></HTML>\n");
+Service Info: CPE: cpe:/h:cisco:e4200
+
+Nmap scan report for 192.168.1.3.non-exists.ptr.local (192.168.1.3)
+Host is up (0.0053s latency).
+Not shown: 988 closed tcp ports (conn-refused)
+PORT     STATE    SERVICE         VERSION
+21/tcp   filtered ftp
+22/tcp   filtered ssh
+23/tcp   filtered telnet
+53/tcp   filtered domain
+80/tcp   open     nagios-nsca     Nagios NSCA
+|_http-title: Did not follow redirect to https://192.168.1.3.non-exists.ptr.local:443
+139/tcp  filtered netbios-ssn
+161/tcp  filtered snmp
+443/tcp  open     ssl/https
+|_ssl-date: TLS randomness does not represent time
+|_http-title: Site doesn't have a title (text/html).
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.0 200 OK
+|     Content-Type: text/html
+|     Accept-Ranges: bytes
+|     ETag: "1972509026"
+|     Last-Modified: Fri, 17 Feb 2023 01:56:14 GMT
+|     Cache-Control: no-cache, no-store, must-revalidate, pre-check=0, post-check=0,max-age=0, s-maxage=0
+|     Expires: 0
+|     Pragma: no-cache
+|     Strict-Transport-Security: max-age=15768000; includeSubDomains
+|     Content-Length: 7839
+|     Connection: close
+|     Date: Sat, 06 Dec 2025 05:01:09 GMT
+|     <!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title></title><link rel="shortcut icon" href=/favicon.ico><link href=/static/css/chunk-elementUI.26ebffab.css rel=stylesheet><link href=/static/css/chunk-libs.e5400b9a.css rel=stylesheet><link href=/static/css/app.99d9b0e2.css rel=stylesheet></head><body><div id=app></div><script>!function(c){function e(e){for(var u,h,d=e[0],a=e[1],t=e[2],r=0,o=[];r<d.length;r++)h=d[r],f[h]&&o.pu
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Content-Type: text/html
+|     Accept-Ranges: bytes
+|     ETag: "1972509026"
+|     Last-Modified: Fri, 17 Feb 2023 01:56:14 GMT
+|     Cache-Control: no-cache, no-store, must-revalidate, pre-check=0, post-check=0,max-age=0, s-maxage=0
+|     Expires: 0
+|     Pragma: no-cache
+|     Strict-Transport-Security: max-age=15768000; includeSubDomains
+|     Content-Length: 7839
+|     Connection: close
+|     Date: Sat, 06 Dec 2025 05:01:07 GMT
+|     <!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title></title><link rel="shortcut icon" href=/favicon.ico><link href=/static/css/chunk-elementUI.26ebffab.css rel=stylesheet><link href=/static/css/chunk-libs.e5400b9a.css rel=stylesheet><link href=/static/css/app.99d9b0e2.css rel=stylesheet></head><body><div id=app></div><script>!function(c){function e(e){for(var u,h,d=e[0],a=e[1],t=e[2],r=0,o=[];r<d.length;r++)h=d[r],f[h]&&o.pu
+|   HTTPOptions: 
+|     HTTP/1.0 200 OK
+|     Allow: OPTIONS, GET, HEAD, POST
+|     Cache-Control: no-cache, no-store, must-revalidate, pre-check=0, post-check=0,max-age=0, s-maxage=0
+|     Expires: 0
+|     Pragma: no-cache
+|     Strict-Transport-Security: max-age=15768000; includeSubDomains
+|     Content-Length: 0
+|     Connection: close
+|_    Date: Sat, 06 Dec 2025 05:01:08 GMT
+|_http-trane-info: Problem with XML parsing of /evox/about
+| ssl-cert: Subject: organizationName=Default Company Ltd/countryName=XX
+| Not valid before: 2023-03-23T07:46:27
+|_Not valid after:  2043-03-18T07:46:27
+445/tcp  filtered microsoft-ds
+3517/tcp open     802-11-iapp?
+8082/tcp filtered blackice-alerts
+8888/tcp filtered sun-answerbook
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port443-TCP:V=7.98%T=SSL%I=7%D=12/6%Time=6933B894%P=arm-apple-darwin24.
+SF:4.0%r(GetRequest,2034,"HTTP/1\.0\x20200\x20OK\r\nContent-Type:\x20text/
+SF:html\r\nAccept-Ranges:\x20bytes\r\nETag:\x20\"1972509026\"\r\nLast-Modi
+SF:fied:\x20Fri,\x2017\x20Feb\x202023\x2001:56:14\x20GMT\r\nCache-Control:
+SF:\x20no-cache,\x20no-store,\x20must-revalidate,\x20pre-check=0,\x20post-
+SF:check=0,max-age=0,\x20s-maxage=0\r\nExpires:\x200\r\nPragma:\x20no-cach
+SF:e\r\nStrict-Transport-Security:\x20max-age=15768000;\x20includeSubDomai
+SF:ns\r\nContent-Length:\x207839\r\nConnection:\x20close\r\nDate:\x20Sat,\
+SF:x2006\x20Dec\x202025\x2005:01:07\x20GMT\r\n\r\n<!DOCTYPE\x20html><html>
+SF:<head><meta\x20charset=utf-8><meta\x20name=viewport\x20content=\"width=
+SF:device-width,initial-scale=1\"><title></title><link\x20rel=\"shortcut\x
+SF:20icon\"\x20href=/favicon\.ico><link\x20href=/static/css/chunk-elementU
+SF:I\.26ebffab\.css\x20rel=stylesheet><link\x20href=/static/css/chunk-libs
+SF:\.e5400b9a\.css\x20rel=stylesheet><link\x20href=/static/css/app\.99d9b0
+SF:e2\.css\x20rel=stylesheet></head><body><div\x20id=app></div><script>!fu
+SF:nction\(c\){function\x20e\(e\){for\(var\x20u,h,d=e\[0\],a=e\[1\],t=e\[2
+SF:\],r=0,o=\[\];r<d\.length;r\+\+\)h=d\[r\],f\[h\]&&o\.pu")%r(HTTPOptions
+SF:,142,"HTTP/1\.0\x20200\x20OK\r\nAllow:\x20OPTIONS,\x20GET,\x20HEAD,\x20
+SF:POST\r\nCache-Control:\x20no-cache,\x20no-store,\x20must-revalidate,\x2
+SF:0pre-check=0,\x20post-check=0,max-age=0,\x20s-maxage=0\r\nExpires:\x200
+SF:\r\nPragma:\x20no-cache\r\nStrict-Transport-Security:\x20max-age=157680
+SF:00;\x20includeSubDomains\r\nContent-Length:\x200\r\nConnection:\x20clos
+SF:e\r\nDate:\x20Sat,\x2006\x20Dec\x202025\x2005:01:08\x20GMT\r\n\r\n")%r(
+SF:FourOhFourRequest,2034,"HTTP/1\.0\x20200\x20OK\r\nContent-Type:\x20text
+SF:/html\r\nAccept-Ranges:\x20bytes\r\nETag:\x20\"1972509026\"\r\nLast-Mod
+SF:ified:\x20Fri,\x2017\x20Feb\x202023\x2001:56:14\x20GMT\r\nCache-Control
+SF::\x20no-cache,\x20no-store,\x20must-revalidate,\x20pre-check=0,\x20post
+SF:-check=0,max-age=0,\x20s-maxage=0\r\nExpires:\x200\r\nPragma:\x20no-cac
+SF:he\r\nStrict-Transport-Security:\x20max-age=15768000;\x20includeSubDoma
+SF:ins\r\nContent-Length:\x207839\r\nConnection:\x20close\r\nDate:\x20Sat,
+SF:\x2006\x20Dec\x202025\x2005:01:09\x20GMT\r\n\r\n<!DOCTYPE\x20html><html
+SF:><head><meta\x20charset=utf-8><meta\x20name=viewport\x20content=\"width
+SF:=device-width,initial-scale=1\"><title></title><link\x20rel=\"shortcut\
+SF:x20icon\"\x20href=/favicon\.ico><link\x20href=/static/css/chunk-element
+SF:UI\.26ebffab\.css\x20rel=stylesheet><link\x20href=/static/css/chunk-lib
+SF:s\.e5400b9a\.css\x20rel=stylesheet><link\x20href=/static/css/app\.99d9b
+SF:0e2\.css\x20rel=stylesheet></head><body><div\x20id=app></div><script>!f
+SF:unction\(c\){function\x20e\(e\){for\(var\x20u,h,d=e\[0\],a=e\[1\],t=e\[
+SF:2\],r=0,o=\[\];r<d\.length;r\+\+\)h=d\[r\],f\[h\]&&o\.pu");
+
+Nmap scan report for 192.168.1.4
+Host is up (0.0091s latency).
+All 1000 scanned ports on 192.168.1.4 are in ignored states.
+Not shown: 1000 closed tcp ports (conn-refused)
+
+Nmap scan report for 192.168.1.5 (192.168.1.5)
+Host is up (0.025s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT      STATE SERVICE    VERSION
+49152/tcp open  tcpwrapped
+62078/tcp open  tcpwrapped
+
+Nmap scan report for 192.168.1.6 (192.168.1.6)
+Host is up (0.0039s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 9.2p1 Debian 2 (protocol 2.0)
+| ssh-hostkey: 
+|   256 8a:28:6c:e7:b7:59:f4:c2:d3:fa:a7:34:31:e6:bd:94 (ECDSA)
+|_  256 02:8a:34:07:ab:0c:1c:59:91:75:fc:05:a2:8f:12:29 (ED25519)
+80/tcp open  http    nginx 1.22.1
+|_http-title: Select Player
+|_http-server-header: nginx/1.22.1
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 192.168.1.7.non-exists.ptr.local (192.168.1.7)
+Host is up (0.0087s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+6668/tcp open  irc?
+|_irc-info: Unable to open connection
+
+Nmap scan report for 192.168.1.8
+Host is up (0.0055s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT      STATE SERVICE    VERSION
+62078/tcp open  tcpwrapped
+
+Nmap scan report for 192.168.1.9 (192.168.1.9)
+Host is up (0.012s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+6668/tcp open  irc?
+|_irc-info: Unable to open connection
+
+Nmap scan report for 192.168.1.11 (192.168.1.11)
+Host is up (0.0079s latency).
+Not shown: 997 closed tcp ports (conn-refused)
+PORT      STATE SERVICE    VERSION
+49152/tcp open  unknown
+49157/tcp open  unknown
+62078/tcp open  tcpwrapped
+
+Nmap scan report for 192.168.1.13.non-exists.ptr.local (192.168.1.13)
+Host is up (0.0078s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+6668/tcp open  irc?
+|_irc-info: Unable to open connection
+
+Nmap scan report for 192.168.1.15
+Host is up (0.000050s latency).
+Not shown: 998 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+5000/tcp open  rtsp
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 2
+|     X-Apple-RequestReceivedTimestamp: 80849111
+|   GetRequest: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 5
+|     X-Apple-RequestReceivedTimestamp: 80844081
+|   HTTPOptions: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 3
+|     X-Apple-RequestReceivedTimestamp: 80849095
+|   RTSPRequest: 
+|     RTSP/1.0 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 3
+|     X-Apple-RequestReceivedTimestamp: 80844099
+|   SIPOptions: 
+|     RTSP/1.0 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     CSeq: 42 OPTIONS
+|     X-Apple-ProcessingTime: 0
+|_    X-Apple-RequestReceivedTimestamp: 80849124
+|_rtsp-methods: ERROR: Script execution failed (use -d to debug)
+7000/tcp open  rtsp
+|_irc-info: Unable to open connection
+|_rtsp-methods: ERROR: Script execution failed (use -d to debug)
+| fingerprint-strings: 
+|   FourOhFourRequest: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 1
+|     X-Apple-RequestReceivedTimestamp: 80849130
+|   GetRequest: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 3
+|     X-Apple-RequestReceivedTimestamp: 80849107
+|   HTTPOptions: 
+|     HTTP/1.1 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 1
+|     X-Apple-RequestReceivedTimestamp: 80849123
+|   RTSPRequest: 
+|     RTSP/1.0 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     X-Apple-ProcessingTime: 5
+|     X-Apple-RequestReceivedTimestamp: 80844094
+|   SIPOptions: 
+|     RTSP/1.0 403 Forbidden
+|     Content-Length: 0
+|     Server: AirTunes/870.14.1
+|     CSeq: 42 OPTIONS
+|     X-Apple-ProcessingTime: 1
+|_    X-Apple-RequestReceivedTimestamp: 80849135
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5000-TCP:V=7.98%I=7%D=12/6%Time=6933B88E%P=arm-apple-darwin24.4.0%r
+SF:(GetRequest,8F,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r
+SF:\nServer:\x20AirTunes/870\.14\.1\r\nX-Apple-ProcessingTime:\x205\r\nX-A
+SF:pple-RequestReceivedTimestamp:\x2080844081\r\n\r\n")%r(RTSPRequest,8F,"
+SF:RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Air
+SF:Tunes/870\.14\.1\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestRece
+SF:ivedTimestamp:\x2080844099\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x20403
+SF:\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/870\.14\.1
+SF:\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x
+SF:2080849095\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbid
+SF:den\r\nContent-Length:\x200\r\nServer:\x20AirTunes/870\.14\.1\r\nX-Appl
+SF:e-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x2080849111
+SF:\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Le
+SF:ngth:\x200\r\nServer:\x20AirTunes/870\.14\.1\r\nCSeq:\x2042\x20OPTIONS\
+SF:r\nX-Apple-ProcessingTime:\x200\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:080849124\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port7000-TCP:V=7.98%I=7%D=12/6%Time=6933B893%P=arm-apple-darwin24.4.0%r
+SF:(RTSPRequest,8F,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\
+SF:r\nServer:\x20AirTunes/870\.14\.1\r\nX-Apple-ProcessingTime:\x205\r\nX-
+SF:Apple-RequestReceivedTimestamp:\x2080844094\r\n\r\n")%r(GetRequest,8F,"
+SF:HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Air
+SF:Tunes/870\.14\.1\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestRece
+SF:ivedTimestamp:\x2080849107\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x20403
+SF:\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/870\.14\.1
+SF:\r\nX-Apple-ProcessingTime:\x201\r\nX-Apple-RequestReceivedTimestamp:\x
+SF:2080849123\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbid
+SF:den\r\nContent-Length:\x200\r\nServer:\x20AirTunes/870\.14\.1\r\nX-Appl
+SF:e-ProcessingTime:\x201\r\nX-Apple-RequestReceivedTimestamp:\x2080849130
+SF:\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Le
+SF:ngth:\x200\r\nServer:\x20AirTunes/870\.14\.1\r\nCSeq:\x2042\x20OPTIONS\
+SF:r\nX-Apple-ProcessingTime:\x201\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:080849135\r\n\r\n");
+
+Nmap scan report for 192.168.1.21 (192.168.1.21)
+Host is up (0.0061s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT     STATE SERVICE VERSION
+6668/tcp open  irc?
+|_irc-info: Unable to open connection
+
+Nmap scan report for 192.168.1.50 (192.168.1.50)
+Host is up (0.0035s latency).
+Not shown: 993 closed tcp ports (conn-refused)
+PORT     STATE SERVICE        VERSION
+21/tcp   open  ftp            MikroTik router ftpd 7.16.1
+| ftp-syst: 
+|   SYST: UNIX MikroTik 7.16.1
+|   STAT: 
+|  MikroTik FTP server (MikroTik 7.16.1) status:
+| Logged in as 
+| TYPE: ASCII; STRUcture: File; transfer MODE: Stream
+| No data connection
+|_End of status
+22/tcp   open  ssh            MikroTik RouterOS sshd (protocol 2.0)
+| ssh-hostkey: 
+|_  2048 bb:97:a2:1e:c9:4d:6e:e2:b2:88:7d:9e:3e:bc:8c:98 (RSA)
+23/tcp   open  telnet         Linux telnetd
+53/tcp   open  domain         (generic dns response: NOTIMP)
+80/tcp   open  http
+| fingerprint-strings: 
+|   GetRequest: 
+|     HTTP/1.0 200 OK
+|     Cache-Control: max-age=31536000
+|     Connection: close
+|     Content-Length: 2723
+|     Content-Type: text/html
+|     Date: Fri, 05 Dec 2025 23:15:16 GMT
+|     Expires: Sat, 05 Dec 2026 23:15:16 GMT
+|     X-Frame-Options: sameorigin
+|     <!doctype html>
+|     <html lang="en">
+|     <meta charset="utf-8">
+|     <link rel="icon" href="/favicon.png">
+|     <link rel="icon" href="/favicon.svg">
+|     <title>RouterOS</title>
+|     <style>
+|     body {
+|     font-family: Verdana, Geneva, sans-serif;
+|     font-size: 11px;
+|     {border: none}
+|     img:hover {opacity: 0.8;}
+|     font-size: 1.7em;
+|     display: inline;
+|     margin-bottom: 10px;
+|     #container {
+|     width: 70%;
+|     margin: 10% auto;
+|     #box {
+|     background: linear-gradient(#ffffff,#f3f3f3);
+|     border: 1px solid #c1c1c1;
+|     padding: 30px;
+|     .floater {float: left; margin-right: 10px;}
+|     .floater label {display: block; text-align: center;}
+|     #login {margin: 2em 0 2em 0;}
+|     #login td {padding: 0 4px
+|   HTTPOptions, RTSPRequest: 
+|     HTTP/1.0 503 Service Unavailable
+|     Cache-Control: no-store
+|     Connection: close
+|     Content-Length: 109
+|     Content-Type: text/html
+|     Date: Fri, 05 Dec 2025 23:15:16 GMT
+|     Expires: 0
+|     Pragma: no-cache
+|     X-Frame-Options: sameorigin
+|     <!doctype html>
+|     <html lang=en>
+|     <title>Error 503 : unknown method</title>
+|_    <h1>Error 503 : unknown method</h1>
+| http-robots.txt: 1 disallowed entry 
+|_/
+|_http-title: RouterOS
+2000/tcp open  bandwidth-test MikroTik bandwidth-test server
+8291/tcp open  winbox         MikroTik WinBox
+| mikrotik-routeros-version: 
+|   list: 
+| wave2.jg    7.16.1
+| secure.jg   7.16.1
+| ppp.jg      7.16.1
+| ipv6.jg     7.16.1
+| dhcp.jg     7.16.1
+| advtool.jg  7.16.1
+|_roteros.jg  7.16.1
+2 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port53-TCP:V=7.98%I=7%D=12/6%Time=6933B893%P=arm-apple-darwin24.4.0%r(D
+SF:NSVersionBindReqTCP,E,"\0\x0c\0\x06\x81\x84\0\0\0\0\0\0\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port80-TCP:V=7.98%I=7%D=12/6%Time=6933B88E%P=arm-apple-darwin24.4.0%r(G
+SF:etRequest,B83,"HTTP/1\.0\x20200\x20OK\r\nCache-Control:\x20max-age=3153
+SF:6000\r\nConnection:\x20close\r\nContent-Length:\x202723\r\nContent-Type
+SF::\x20text/html\r\nDate:\x20Fri,\x2005\x20Dec\x202025\x2023:15:16\x20GMT
+SF:\r\nExpires:\x20Sat,\x2005\x20Dec\x202026\x2023:15:16\x20GMT\r\nX-Frame
+SF:-Options:\x20sameorigin\r\n\r\n<!doctype\x20html>\n<html\x20lang=\"en\"
+SF:>\n<meta\x20charset=\"utf-8\">\n<link\x20rel=\"icon\"\x20href=\"/favico
+SF:n\.png\">\n<link\x20rel=\"icon\"\x20href=\"/favicon\.svg\">\n<title>Rou
+SF:terOS</title>\n<style>\nbody\x20{\n\x20\x20\x20\x20font-family:\x20Verd
+SF:ana,\x20Geneva,\x20sans-serif;\n\x20\x20\x20\x20font-size:\x2011px;\n}\
+SF:nimg\x20{border:\x20none}\nimg:hover\x20{opacity:\x200\.8;}\nh1\x20{\n\
+SF:x20\x20\x20\x20font-size:\x201\.7em;\n\x20\x20\x20\x20display:\x20inlin
+SF:e;\n\x20\x20\x20\x20margin-bottom:\x2010px;\n}\n#container\x20{\n\x20\x
+SF:20\x20\x20width:\x2070%;\n\x20\x20\x20\x20margin:\x2010%\x20auto;\n}\n#
+SF:box\x20{\n\x20\x20\x20\x20background:\x20linear-gradient\(#ffffff,#f3f3
+SF:f3\);\n\x20\x20\x20\x20border:\x201px\x20solid\x20#c1c1c1;\n\x20\x20\x2
+SF:0\x20padding:\x2030px;\n}\n\.floater\x20{float:\x20left;\x20margin-righ
+SF:t:\x2010px;}\n\.floater\x20label\x20{display:\x20block;\x20text-align:\
+SF:x20center;}\n\n#login\x20{margin:\x202em\x200\x202em\x200;}\n#login\x20
+SF:td\x20{padding:\x200\x204px\x20")%r(HTTPOptions,14B,"HTTP/1\.0\x20503\x
+SF:20Service\x20Unavailable\r\nCache-Control:\x20no-store\r\nConnection:\x
+SF:20close\r\nContent-Length:\x20109\r\nContent-Type:\x20text/html\r\nDate
+SF::\x20Fri,\x2005\x20Dec\x202025\x2023:15:16\x20GMT\r\nExpires:\x200\r\nP
+SF:ragma:\x20no-cache\r\nX-Frame-Options:\x20sameorigin\r\n\r\n<!doctype\x
+SF:20html>\n<html\x20lang=en>\n<title>Error\x20503\x20:\x20unknown\x20meth
+SF:od</title>\n<h1>Error\x20503\x20:\x20unknown\x20method</h1>\n")%r(RTSPR
+SF:equest,14B,"HTTP/1\.0\x20503\x20Service\x20Unavailable\r\nCache-Control
+SF::\x20no-store\r\nConnection:\x20close\r\nContent-Length:\x20109\r\nCont
+SF:ent-Type:\x20text/html\r\nDate:\x20Fri,\x2005\x20Dec\x202025\x2023:15:1
+SF:6\x20GMT\r\nExpires:\x200\r\nPragma:\x20no-cache\r\nX-Frame-Options:\x2
+SF:0sameorigin\r\n\r\n<!doctype\x20html>\n<html\x20lang=en>\n<title>Error\
+SF:x20503\x20:\x20unknown\x20method</title>\n<h1>Error\x20503\x20:\x20unkn
+SF:own\x20method</h1>\n");
+Service Info: OSs: Linux, RouterOS 7.16.1; Device: router; CPE: cpe:/o:mikrotik:routeros, cpe:/o:linux:linux_kernel, cpe:/o:mikrotik:routeros:7.16.1
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Dec  6 12:04:17 2025 -- 256 IP addresses (14 hosts up) scanned in 254.27 seconds

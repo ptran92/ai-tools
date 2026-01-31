@@ -13,7 +13,7 @@ from pathlib import Path
 
 
 OLLAMA_API = "http://localhost:11434/api/generate"
-DEFAULT_MODEL = "llama3"
+DEFAULT_MODEL = "gpt-oss-20b"
 SCAN_DIR = Path("scans")
 SCAN_DIR.mkdir(exist_ok=True)
 
@@ -102,7 +102,7 @@ def main():
 
     # --- 6. Send to Ollama ---
     logger.info("Sending to Ollama for analysis...")
-    prompt = f"""You are a senior security analyst. Analyze this Nmap scan and provide a concise report:
+    prompt = f"""You are a senior security analyst. Analyze this Nmap scan and provide a concise and detail report for each host appeared in the report:
 
 - Open ports & services
 - Potential vulnerabilities or risks
